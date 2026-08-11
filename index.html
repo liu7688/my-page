@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 450px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        .avatar {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 36px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 24px;
+        }
+
+        .subtitle {
+            color: #888;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .link-btn {
+            display: block;
+            padding: 14px 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: transform 0.2s, box-shadow 0.2s;
+            color: white;
+        }
+
+        .link-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .link-btn:active {
+            transform: translateY(0);
+        }
+
+        .btn-baidu {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+        }
+
+        .btn-google {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+        }
+
+        .btn-github {
+            background: linear-gradient(135deg, #434343, #000000);
+        }
+
+        .btn-bilibili {
+            background: linear-gradient(135deg, #fb7299, #ff5c7a);
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #aaa;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="avatar">🌐</div>
+        <h1>我的第一个网页</h1>
+        <p class="subtitle">点击下方链接跳转</p>
+
+        <div class="links">
+            <a href="https://www.baidu.com" class="link-btn btn-baidu" target="_blank">
+                🔍 百度搜索
+            </a>
+            <a href="https://www.google.com" class="link-btn btn-google" target="_blank">
+                🌍 Google
+            </a>
+            <a href="https://github.com" class="link-btn btn-github" target="_blank">
+                💻 GitHub
+            </a>
+            <a href="https://www.bilibili.com" class="link-btn btn-bilibili" target="_blank">
+                📺 哔哩哔哩
+            </a>
+        </div>
+
+        <p class="footer">从手机浏览器打开此页面 ✨</p>
+    </div>
+</body>
+</html>
